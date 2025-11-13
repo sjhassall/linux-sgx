@@ -1,0 +1,4 @@
+9fc482d2211aa8692b1a911575471adbcb2996633f664f721fee754c774c67c29fda174f45937a0c[![Route branch events to external dispatcher (if any)](https://github.com/intel/confidential-computing.sgx/actions/workflows/extension_dispatch_event.yml/badge.svg)](https://github.com/intel/confidential-computing.sgx/actions/workflows/extension_dispatch_event.yml){
+  "image": "mcr.microsoft.com/devcontainers/universal:2",
+  "features": {}
+}
