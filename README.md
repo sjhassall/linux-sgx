@@ -1,4 +1,4 @@
-Intel(R) Software Guard Extensions for Linux\* OS
+9e5345c917507684692698464a81ca6728790dfaIntel(R) Software Guard Extensions for Linux\* OS
 ================================================
 
 # linux-sgx
